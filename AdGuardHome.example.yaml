@@ -1,0 +1,39 @@
+# AdGuard Home - Pasif Gozlem (Engellemesiz) Ornek Yapilandirma
+# Kullanim (Mac): caffeinate -s sudo ./AdGuardHome -c AdGuardHome.example.yaml -w ./data
+# Panel: http://127.0.0.1:3000
+
+http:
+  address: 127.0.0.1:3000
+users: []
+language: tr
+theme: dark
+dns:
+  bind_hosts:
+    - 0.0.0.0
+  port: 53
+  anonymize_client_ip: false
+  ratelimit: 0
+  upstream_dns:
+    - 1.1.1.1
+    - 8.8.8.8
+  bootstrap_dns:
+    - 1.1.1.1
+    - 8.8.8.8
+  upstream_mode: parallel
+  cache_enabled: true
+  serve_plain_dns: true
+querylog:
+  enabled: true
+  file_enabled: true
+  interval: 168h
+  size_memory: 5000
+statistics:
+  enabled: true
+  interval: 168h
+filtering:
+  filtering_enabled: false
+  protection_enabled: false
+  rewrites_enabled: false
+  parental_enabled: false
+  safebrowsing_enabled: false
+schema_version: 29
